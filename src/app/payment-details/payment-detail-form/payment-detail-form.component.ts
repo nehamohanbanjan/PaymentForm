@@ -30,6 +30,7 @@ export class PaymentDetailFormComponent {
         this.service.list = res as PaymentDetail[];
         this.service.resetForm(form);
         this.toastr.success('Inserted successfully', 'Payment Detail Register');
+        
       },
       error: (err) => {
         console.log(err);
